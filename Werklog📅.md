@@ -22,7 +22,7 @@
 ##### [Analyse](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/1.-Analyse%F0%9F%94%8E)
 * Ik heb een [site map](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/1.-Analyse%F0%9F%94%8E#site-map) gemaakt waarbij ik de opbouw van de website probeer te realiseren.
 
-##### [bouwen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
+##### [Bouwen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
 * ik heb dingen als `node` en `nodemon` geinstalleerd om een van de eerste stappen te voorbereiden op het maken van een server-side website. om stap [1. installeren van de juiste programma's](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F#1-installeren-van-de-juiste-programmas) te gebruiken
 
 ##### [Ontwerpen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F)
