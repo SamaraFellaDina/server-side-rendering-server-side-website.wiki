@@ -13,3 +13,5 @@
 * Ik heb een [Team canvas](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/1.-Analyse%F0%9F%94%8E#team-canvas) gemaakt met mijn teamgenoten. 
 
 ## 📅05-03-24
+### Wat heb je vandaag gedaan?
+* Een [project](https://github.com/users/SamaraFellaDina/projects/8) gemaakt.
