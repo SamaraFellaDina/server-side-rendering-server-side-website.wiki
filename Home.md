@@ -10,9 +10,9 @@ Welcome to the connect-your-tribe-squad-page wiki!
 
 ## Navigeer door deze Repository heen.
 * [Code]()
-* [Issues]()
-* [Commits]()
-* [Project board💪]()
+* [Issues](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/issues)
+* [Commits](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/commits/main/)
+* [Project board💪](https://github.com/users/SamaraFellaDina/projects/8)
 
 ## DOD
 - [ ] Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
