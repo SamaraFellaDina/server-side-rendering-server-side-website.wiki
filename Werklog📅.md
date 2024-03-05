@@ -11,3 +11,5 @@
 ##### [Analyse](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/1.-Analyse%F0%9F%94%8E)
 * Ik heb in de analyse de [briefing](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/1.-Analyse%F0%9F%94%8E#debriefing) Gemaakt. 
 * Ik heb een [Team canvas](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/1.-Analyse%F0%9F%94%8E#team-canvas) gemaakt met mijn teamgenoten. 
+
+## 📅05-03-24
