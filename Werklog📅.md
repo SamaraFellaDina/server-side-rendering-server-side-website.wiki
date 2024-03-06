@@ -27,3 +27,9 @@
 
 ##### [Ontwerpen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F)
 * ik heb schetsen gemaakt in [Figma](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#schetsen-in-figma)
+
+## 📅06-03-24
+### Wat heb je vandaag gedaan?
+* Aantekeningen gemaakt van de workshop van vandaag. 
+* Aan de code gewerkt.
+  * [Commits](https://github.com/fdnd-task/server-side-rendering-server-side-website/compare/main...SamaraFellaDina:server-side-rendering-server-side-website:main)
