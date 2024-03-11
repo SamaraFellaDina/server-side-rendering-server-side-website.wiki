@@ -1,4 +1,3 @@
-Welcome to the connect-your-tribe-squad-page wiki!
 
 # Scroll door de wiki heen
 * [1. Analyse🔎](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/1.-Analyse%F0%9F%94%8E)
