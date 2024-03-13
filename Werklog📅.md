@@ -33,3 +33,6 @@
 * Aantekeningen gemaakt van de workshop van vandaag. 
 * Aan de code gewerkt.
   * [Commits](https://github.com/fdnd-task/server-side-rendering-server-side-website/compare/main...SamaraFellaDina:server-side-rendering-server-side-website:main)
+
+## 📅07-03-24
+## 📅08-03-24
