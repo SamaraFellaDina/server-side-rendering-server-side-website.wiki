@@ -8,7 +8,7 @@
 * [Werklog📅](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/Werklog%F0%9F%93%85)
 
 ## Navigeer door deze Repository heen.
-* [Code]()
+* [Sprint review](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/4.-Testen%F0%9F%A7%AA#sprint-review)
 * [Issues](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/issues)
 * [Commits](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/commits/main/)
 * [Project board💪](https://github.com/users/SamaraFellaDina/projects/8)
