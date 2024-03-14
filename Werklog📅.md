@@ -35,7 +35,9 @@
   * [Commits](https://github.com/fdnd-task/server-side-rendering-server-side-website/compare/main...SamaraFellaDina:server-side-rendering-server-side-website:main)
 
 ## 📅07-03-24
-## 📅08-03-24
+### Wat heb je vandaag gedaan?
+* Naar practicum gegaan
+  * code verder schrijven
 
 # 🐌Week 2
 ## 📅11-03-24
