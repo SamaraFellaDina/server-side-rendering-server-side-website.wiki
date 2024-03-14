@@ -41,8 +41,32 @@
 
 # 🐌Week 2
 ## 📅11-03-24
+### Wat heb je vandaag gedaan?
+* verder gewerkt aan de code van de opdracht.
+
 ## 📅12-03-24
+### Wat heb je vandaag gedaan?
+* verder gewerkt aan de code van de opdracht.
+* Server live gezet via cyclic
+
 ## 📅13-03-24
+### Wat heb je vandaag gedaan?
+* verder gewerkt aan de code van de opdracht.
+* Testen met andere gebruikers 
+* Sprint review gehouden
+
+#### wiki
+##### [Testen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/4.-Testen%F0%9F%A7%AA)
+* Ik heb de [testen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/4.-Testen%F0%9F%A7%AA#vragen-stellen-aan-verschillende-gebruikers) met verschillende gebruikers gedaan door ze verschillende vragen te stellen. 
+* Ik heb een [sprint review](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/4.-Testen%F0%9F%A7%AA#sprint-review) gedaan met de opdracht gever
+
 ## 📅14-03-24
-## 📅15-03-24
+### Wat heb je vandaag gedaan?
+* Wiki geschreven
+#### wiki
+##### [Bouwen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
+* Ik heb meer vertelt over de code die ik heb geschreven in de `server.js`
+##### [Testen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/4.-Testen%F0%9F%A7%AA)
+* Ik heb aan meer gebruikers [vragen](https://github.com/SamaraFellaDina/server-side-rendering-server-side-website/wiki/4.-Testen%F0%9F%A7%AA#vragen-stellen-aan-verschillende-gebruikers) gestelt over de website.
+
 
